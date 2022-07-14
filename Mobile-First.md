@@ -2,3 +2,13 @@
 A requirement of this site is that it is mobile friendly.  In order to do this, we will follow a technique known as 'mobile first'.  This firstly involves designing a simple stylesheet for the site that will present the content in a mobile friendly fashion.  The benefits of this are:
 1.	Focuses the designer on the key content.
 2.	The 'mobile' stylesheet will download first - other stylesheets for larger screens (laptops, desktops) will only be downloaded if required - as such this approach is kinder on mobile user's data allowance.
+
+## Adding Some Styles
+There is already a file _css/mobile.css_.  Add the following CSS rule:
+
+`body{`. 
+    `font-family: Arial, Helvetica, sans-serif;`. 
+    `padding:0;`. 
+    `margin: 0;`. 
+`}`. 
+
