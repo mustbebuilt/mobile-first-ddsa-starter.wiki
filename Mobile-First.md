@@ -16,7 +16,7 @@ body{
 
 ## Attach the stylesheet
 
-In the _index.html_ file attach the stylesheet with the link element.  This should be placed inside the `<head>` ie
+In the _index.html_ file attach the stylesheet with the link element.  This should be placed inside the `<head>` below the `<title>` ie
 ```html
     <title>Demo Mobile First Web Page</title>
     <link rel="stylesheet" href="css/mobile.css" />
