@@ -14,5 +14,7 @@ body{
 }
 ```
 
-Then do sumit
+When tested the font will change but nothing else.  The above CSS rule uses a CSS selector of `body`.  This will target every element in the `<body>`.  (See [https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors)).
+
+
 
