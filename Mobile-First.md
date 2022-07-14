@@ -6,9 +6,9 @@ A requirement of this site is that it is mobile friendly.  In order to do this, 
 ## Adding Some Styles
 There is already a file _css/mobile.css_.  Add the following CSS rule:
 
-`body{
+```body{
     font-family: Arial, Helvetica, sans-serif;
     padding:0;
     margin: 0;
-}`
+}```
 
