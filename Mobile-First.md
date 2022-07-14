@@ -16,5 +16,14 @@ body{
 
 When tested the font will change but nothing else.  The above CSS rule uses a CSS selector of `body`.  This will target every element in the `<body>`.  (See [https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors)).
 
+Add some more rules to style the `div` of class `headerContainer` and the `<h2>` element in side the <header>
 
+```css
+.headerContainer{
+    background: rgba(0,0,0,0.8);
+}
+header h2{
+    color:#fff;
+} 
+```
 
