@@ -10,5 +10,7 @@ There is already a file _css/mobile.css_.  Add the following CSS rule:
     font-family: Arial, Helvetica, sans-serif;
     padding:0;
     margin: 0;
-}```
+}
+
+Then do sumit
 
