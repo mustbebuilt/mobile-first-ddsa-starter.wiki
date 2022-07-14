@@ -31,5 +31,5 @@ The above our examples of class selectors and contextual selectors respectively.
 ```css
 <div class="headerContainer">
 ```
-
+The CSS rule of `header h2` is applied when the HTML document has contains a `<h2>` that is the child of a `<header>`.  If that scenario is found the rule is applied.
 
